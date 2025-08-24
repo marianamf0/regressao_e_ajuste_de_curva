@@ -1,0 +1,24 @@
+[tool.poetry]
+name = "atividade-regressao"
+version = "0.1.0"
+description = ""
+authors = ["marianamf0 <“mmf.marianaf@gmail.com”>"]
+readme = "README.md"
+packages = [{include = "atividade_regressao"}]
+
+[tool.poetry.dependencies]
+python = "^3.11"
+numpy = "^2.3.2"
+ucimlrepo = "^0.0.7"
+matplotlib = "^3.10.5"
+pandas = "^2.3.1"
+scikit-learn = "^1.7.1"
+
+
+[tool.poetry.group.dev.dependencies]
+notebook = "^7.4.5"
+ipykernel = "^6.30.1"
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
